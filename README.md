@@ -4,6 +4,13 @@ Twelve fail-closed MCP tools for turning a reference image into user-owned proce
 source. The server evaluates plans, `ObjectSculptSpec` depth, captured frames, pass gates and the
 complete Stage R animation contract; it never generates source or launches a browser.
 
+
+## Glama listing
+
+[![threenative-sculpt-mcp MCP server](https://glama.ai/mcp/servers/ThreeNativeHQ/threenative-sculpt-mcp/badges/score.svg)](https://glama.ai/mcp/servers/ThreeNativeHQ/threenative-sculpt-mcp)
+
+Browse the tools and quality score on [Glama](https://glama.ai/mcp/servers/ThreeNativeHQ/threenative-sculpt-mcp), or try the server online with the [MCP Inspector](https://glama.ai/mcp/inspector).
+
 ## Run locally
 
 ```sh
